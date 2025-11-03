@@ -1,0 +1,17 @@
+{
+  "classes": [
+    "Araceli",
+    "Gianluca",
+    "Katherine",
+    "Maria"
+  ],
+  "input_size": [
+    160,
+    160
+  ],
+  "accuracy": 0.3214285671710968,
+  "precision": 0.0,
+  "recall": 0.0,
+  "total_parameters": 4873767,
+  "training_date": "2025-11-03T15:18:07"
+}
